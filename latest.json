@@ -1,19 +1,19 @@
 {
-  "version": "0.5.8",
+  "version": "0.5.9",
   "notes": "## Qu\u00c3\u00a9 hay de nuevo en esta versi\u00c3\u00b3n\nActualiz\u00c3\u00a1 desde la app o descarg\u00c3\u00a1 el instalador abajo.",
-  "pub_date": "2026-11-24T22:55:45.681Z",
+  "pub_date": "2026-12-04T00:47:30.789Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXJyQlVDNGZEdit0YkdiKzVacFJMSTFXeE92QmF2S0R3R25ldk1Eajk0a0U0VGNEVUh0MFpQMVd4N0hhMmFBNThEcTZpWE9CL3N6NXBTcExaaUxOT3d0azIrQy9yUHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTYwOTQxCWZpbGU6U0lHUkFfMC41LjhfeDY0X2VzLUVTLm1zaQp1Y1FPVW9RVm9Tc2xOanJsZ1VwQlo1ZXVuNUlHSXpCb2xOL2RoMGRKNDJlT2tieXhzR0dwVUd4UFJFSVJoN1RBdktxUkYwQVBTZ3FJSEdkT3lFYytDdz09Cg==",
-      "url": "https://github.com/FrancoStoll/update/releases/download/v0.5.8/SIGRA_0.5.8_x64_es-ES.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXJyQlVDNGZEdi9hbXN2OGY0czREaXdSYnFEMVAxMm9UWmZGOGdPSVkrdyt3N21zU2Y1UHZ0a2lVcjkxREhQSC9XYUdaZGRlMFNURURJbzVxeERlb0Y3clFkZmVKVmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ1MjQ1CWZpbGU6U0lHUkFfMC41LjlfeDY0X2VzLUVTLm1zaQpXRXk5MzNxdVk5NlVPNWRlcG5na1AzLzc2SzR1STBVOENxd1Y0ZkdqZG8wcnFzSXJBMzE0dzRWdXNQcVdsY1FnaWZiTHhYOVNJNGhCRzhwNTdrNlpCUT09Cg==",
+      "url": "https://github.com/FrancoStoll/update/releases/download/v0.5.9/SIGRA_0.5.9_x64_es-ES.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXJyQlVDNGZEdit0YkdiKzVacFJMSTFXeE92QmF2S0R3R25ldk1Eajk0a0U0VGNEVUh0MFpQMVd4N0hhMmFBNThEcTZpWE9CL3N6NXBTcExaaUxOT3d0azIrQy9yUHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTYwOTQxCWZpbGU6U0lHUkFfMC41LjhfeDY0X2VzLUVTLm1zaQp1Y1FPVW9RVm9Tc2xOanJsZ1VwQlo1ZXVuNUlHSXpCb2xOL2RoMGRKNDJlT2tieXhzR0dwVUd4UFJFSVJoN1RBdktxUkYwQVBTZ3FJSEdkT3lFYytDdz09Cg==",
-      "url": "https://github.com/FrancoStoll/update/releases/download/v0.5.8/SIGRA_0.5.8_x64_es-ES.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXJyQlVDNGZEdi9hbXN2OGY0czREaXdSYnFEMVAxMm9UWmZGOGdPSVkrdyt3N21zU2Y1UHZ0a2lVcjkxREhQSC9XYUdaZGRlMFNURURJbzVxeERlb0Y3clFkZmVKVmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ1MjQ1CWZpbGU6U0lHUkFfMC41LjlfeDY0X2VzLUVTLm1zaQpXRXk5MzNxdVk5NlVPNWRlcG5na1AzLzc2SzR1STBVOENxd1Y0ZkdqZG8wcnFzSXJBMzE0dzRWdXNQcVdsY1FnaWZiTHhYOVNJNGhCRzhwNTdrNlpCUT09Cg==",
+      "url": "https://github.com/FrancoStoll/update/releases/download/v0.5.9/SIGRA_0.5.9_x64_es-ES.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXJyQlVDNGZEdnhKdzlQQ1ZENUd5Sjc1MWNGZ3ExT21leFUrYjJ4eHVjd05lNlFVS1h5YVRHeU9kb1RSYmEvNEJDQ2w5aDFTL0JCUitDT0g0WDBpNmQ2WlYrS3NpckFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTYwOTQxCWZpbGU6U0lHUkFfMC41LjhfeDY0LXNldHVwLmV4ZQpBcGpsalFKdDJadUYyQTFQMGdHcFZ2emVoYU5CZWc3UElUVDJxRkd5cG1NWDBIMzkzYnNzUTdzeHRKVnU5N2FnZXRyejBQUGVkK1h6WTBndktCS0xCdz09Cg==",
-      "url": "https://github.com/FrancoStoll/update/releases/download/v0.5.8/SIGRA_0.5.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXJyQlVDNGZEdnhzS25oUEUwSW5mSWpKOFBuNnA2NGIvMHhIdHNacmFHdEhkYXYyUWxNVGJhYTNjOEFJcEZ3RlF5ZlkvRkV6aElXa0NhZHMrRjcvYURFS0h0ZHRQSkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ1MjQ1CWZpbGU6U0lHUkFfMC41LjlfeDY0LXNldHVwLmV4ZQp5amc4dmN1QmJaM3Z3UWFubmNzZTJ3ZVo3VjVvWGg5ckplMWNsTW1yc3Y3QnJ4UUIxaksyZHV5eHVLa2RMczcySlRETVNXOG5mWXdBUHNuOTBhM0ZEZz09Cg==",
+      "url": "https://github.com/FrancoStoll/update/releases/download/v0.5.9/SIGRA_0.5.9_x64-setup.exe"
     }
   }
 }
